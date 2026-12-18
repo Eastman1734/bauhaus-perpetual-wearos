@@ -1,5 +1,16 @@
 # Bauhaus Perpetual — циферблат Wear OS (WFF v4)
 
+![Циферблат](docs/preview.png)
+
+Режимы: полный, фокус и AOD
+
+![Режимы](docs/preview_modes.png)
+
+Цветовые темы Bauhaus (меню «Настроить»)
+
+![Темы](docs/preview_themes.png)
+
+
 Цель: Samsung Galaxy Watch Ultra (2025), Wear OS 6, 480×480. Формат: Watch Face Format v4, без кода.
 
 ## Меню «Настроить» (долгое нажатие на циферблат)
